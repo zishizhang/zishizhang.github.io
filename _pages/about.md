@@ -32,7 +32,7 @@ Hi🙋! I am a PhD student at the Guanghua School of Management (GSM), Peking Un
 
 - LLM Pricing Agents as Rote Learners. [[SSRN]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7555398) (α-β) Jinhui Han, Ming Hu, Zishi Zhang
 
-- Under revision at *Operations Research.* 
+ - Under revision at *Operations Research.* 
   
 - Debiasing AI Social Simulation. [[SSRN]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377338) (α-β) Jinhui Han, Ming Hu, Zishi Zhang
   
